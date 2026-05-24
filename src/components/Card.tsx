@@ -8,8 +8,16 @@ type CardProps = {
 const Card = ({ title, description}: CardProps) => {
     const [likes, setLikes] = useState(0)
 
-    const handleLike = () => {
+    const handleIncrease = () => {
         setLikes(likes + 1)
+    }
+
+    const handleDecrease = () => {
+        setLikes(likes - 1)
+    }
+
+    const handleReset = () => {
+        setLikes(0)
     }
 
     return (
@@ -17,8 +25,16 @@ const Card = ({ title, description}: CardProps) => {
             <h3>{title}</h3>
             <p>{description}</p>
 
-            <button onClick={handleLike}>
-                Likes: {likes}
+            <button onClick={handleIncrease}>
+                Incrementar
+            </button>
+
+            <button onClick={handleDecrease}>
+                Decrementar
+            </button>
+
+            <button onClick={handleReset}>
+                Reset
             </button>
         </div>
     );
