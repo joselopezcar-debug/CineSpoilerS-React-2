@@ -1,6 +1,9 @@
-const Card = () => {
-    const title = "José Alonso"  
-    const description = "Student"
+type CardProps = {
+    title: string;
+    description: string;
+}
+
+const Card = ({ title, description}: CardProps) => {
 
     return (
         <div className="card">

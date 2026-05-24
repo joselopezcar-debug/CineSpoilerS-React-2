@@ -5,7 +5,10 @@ function App() {
   return (
     <main>
       <h1>CineSoilerS</h1>
-      <Card />
+      <Card 
+        title='José Alonso'
+        description='Student'
+      />
     </main>
   );
 }
